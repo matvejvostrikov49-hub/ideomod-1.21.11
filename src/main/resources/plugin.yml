@@ -1,0 +1,21 @@
+name: IdeoBox
+version: '${version}'
+main: ru.ideobox.IdeoBoxPlugin
+api-version: '1.21'
+author: IdeoBox
+softdepend: [PlaceholderAPI]
+commands:
+  ideobox:
+    description: Main IdeoBox command
+    usage: /ideobox <top|reload>
+    aliases: [ib]
+    permission: ideobox.admin
+  blocktop:
+    description: Shows the mined-block leaderboard
+    usage: /blocktop [page]
+    permission: ideobox.top
+permissions:
+  ideobox.admin:
+    default: op
+  ideobox.top:
+    default: true
