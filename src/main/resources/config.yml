@@ -1,0 +1,10 @@
+messages:
+  prefix: '&4IdeoBox '
+  no-permission: '&cYou do not have permission.'
+  reloaded: '&aConfiguration and data reloaded.'
+  invalid-page: '&cInvalid page number.'
+  top-title: '&7Top players by blocks mined:'
+  top-entry: '&f%position%. &a%player% &7- &f%amount%'
+  top-empty: '&7No mining statistics yet.'
+leaderboard:
+  entries-per-page: 10
